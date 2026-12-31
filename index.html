@@ -54,17 +54,16 @@
 
   /* Hero */
   .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:120px var(--gutter) 64px;overflow:hidden}
-  .hero::before,.hero::after{content:"";position:absolute;left:0;right:0;height:9vh;background:#000;z-index:2}
-  .hero::before{top:0}.hero::after{bottom:0}
+  .hero::before{content:"";position:absolute;top:0;left:0;right:0;height:9vh;background:#000;z-index:2}
   .hero-bg{position:absolute;inset:0;z-index:0;background:
-      linear-gradient(180deg, rgba(11,11,12,.25) 0%, rgba(11,11,12,.35) 45%, rgba(11,11,12,.85) 100%),
+      linear-gradient(180deg, rgba(11,11,12,.25) 0%, rgba(11,11,12,.35) 45%, var(--bg) 100%),
       url('assets/home.jpeg') center / cover no-repeat, var(--bg)}
   .hero-bg video{width:100%;height:100%;object-fit:cover;opacity:.35}
   .hero-inner{position:relative;z-index:3;margin-bottom:9vh}
   .hero-img{display:none}
   @media (max-width:700px){
     .hero{min-height:auto;display:block;padding:64px 0 48px}
-    .hero::before,.hero::after{display:none}
+    .hero::before{display:none}
     .hero-bg{position:relative;inset:auto;background:none}
     .hero-img{display:block;width:100%;height:auto}
     .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,var(--bg) 100%)}
@@ -337,15 +336,6 @@ const PROJECTS = [
     network: "",
     summary: "",
     photos: [], image: "assets/MLR_2.JPG", link: ""
-  },
-  {
-    title: "Split Screen",
-    type: "Video",
-    role: "Editor",
-    year: "2025",
-    network: "",
-    summary: "",
-    video: "", image: "", link: ""
   },
   {
     title: "Drew: The Painter",
